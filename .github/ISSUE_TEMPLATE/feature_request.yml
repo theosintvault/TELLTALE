@@ -1,22 +1,26 @@
 name: Feature request
-description: Propose a new capability
-title: "feat: "
+description: Request a change to TELLTALE
+title: "change: "
 labels: [enhancement]
 body:
   - type: textarea
     id: problem
     attributes:
-      label: Problem statement
-      description: What problem should this solve?
+      label: What needs to change?
+      description: Describe the problem or missing behavior.
     validations:
       required: true
   - type: textarea
-    id: proposal
+    id: request
     attributes:
-      label: Proposed solution
+      label: What should TELLTALE do?
+      description: Describe the result you expect.
     validations:
       required: true
   - type: textarea
-    id: alternatives
+    id: example
     attributes:
-      label: Alternatives considered
+      label: Example or reference
+      description: Add an example or link if it helps explain the request.
+    validations:
+      required: false
